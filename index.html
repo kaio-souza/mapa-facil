@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa Fácil — editor de mapas mentais</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&family=Patrick+Hand&family=Bebas+Neue&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🧠 Mapa Fácil</div>
+  <button id="btnTemplates" class="primary">📚 Modelos</button>
+  <div class="sep"></div>
+  <button id="btnUndo" title="Desfazer (Ctrl+Z)">↶ Desfazer</button>
+  <button id="btnRedo" title="Refazer (Ctrl+Y)">↷ Refazer</button>
+  <div class="sep"></div>
+  <button id="btnAdd" title="Adicionar um tópico solto">＋ Tópico</button>
+  <button id="btnSticker" title="Adicionar figurinha / emoji">😀 Figurinha</button>
+  <div class="sep"></div>
+  <button id="btnZoomOut" title="Diminuir zoom">−</button>
+  <span id="zoomLabel">100%</span>
+  <button id="btnZoomIn" title="Aumentar zoom">+</button>
+  <button id="btnFit" title="Caber na tela">⤢ Ajustar</button>
+  <div class="grow"></div>
+  <button id="btnOpen" title="Abrir arquivo salvo (.json)">📂 Abrir</button>
+  <button id="btnSave" title="Baixar arquivo para editar depois">💾 Salvar</button>
+  <button id="btnPrint" class="primary" title="Imprimir ou salvar como PDF">🖨️ PDF / Imprimir</button>
+  <input type="file" id="fileInput" accept=".json,application/json" hidden>
+</header>
+
+<main class="workspace">
+  <div id="viewport" class="viewport">
+    <div id="stage" class="stage">
+      <div id="board" class="board"></div>
+    </div>
+  </div>
+  <aside id="panel" class="panel"></aside>
+</main>
+
+<div id="hint" class="hint">Dica: <b>clique duas vezes</b> num texto para editar • <b>arraste</b> para mover • <b>Delete</b> apaga</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>Escolha um modelo</h2>
+      <button id="modalClose" class="ghost">✕</button>
+    </div>
+    <p class="muted">Clique em um modelo para começar. Depois é só trocar os textos.</p>
+    <div id="gallery" class="gallery"></div>
+  </div>
+</div>
+
+<div id="emojiPop" class="emoji-pop hidden"></div>
+
+<script src="templates.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
