@@ -2,6 +2,10 @@
 
 Editor de mapas mentais que roda direto no navegador (sem instalar nada).
 
+👉 **Acesse:** https://kaio-souza.github.io/mapa-facil/
+
+📦 **Repositório:** https://github.com/kaio-souza/mapa-facil
+
 - Escolha um **modelo**, clique duas vezes nos textos para editar, arraste os blocos.
 - Mude cor, formato, letra e tamanho no painel da direita.
 - **💾 Salvar** baixa um arquivo `.json` para continuar depois (**📂 Abrir**). O trabalho também fica salvo automaticamente no navegador.

@@ -3,6 +3,10 @@
 ## Visão
 Editor de mapas mentais no navegador, hospedado no GitHub Pages, simples o bastante para um leigo: escolher um modelo pronto, trocar os textos, ajustar cores e salvar em PDF ou imprimir. Um "Canva" focado só em mapas mentais.
 
+## Links
+- Aplicação: https://kaio-souza.github.io/mapa-facil/
+- Repositório: https://github.com/kaio-souza/mapa-facil
+
 ## Público
 Estudantes, professores e qualquer pessoa sem experiência com ferramentas de design que quer montar resumos visuais (como os exemplos da pasta `exemplos/`).
 
