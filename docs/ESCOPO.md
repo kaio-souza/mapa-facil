@@ -41,6 +41,10 @@ Estudantes, professores e qualquer pessoa sem experiência com ferramentas de de
 - Sem dependências de JavaScript externas; apenas Google Fonts.
 - Interface em português e linguagem para leigos.
 
+## Lacunas conhecidas
+- **Testes:** não há testes automatizados. A verificação do MVP foi manual, com capturas de tela de cada modelo e geração de PDF no Chrome em modo headless. Recomendado: testes ponta a ponta (ex.: Playwright) rodando no GitHub Actions antes do deploy (ver ADR-0014).
+- **Acessibilidade:** os blocos não têm papéis/rótulos ARIA, o mapa não é navegável por leitor de tela e nem todas as ações são possíveis só pelo teclado (é preciso o mouse para selecionar um bloco). Contraste depende das cores escolhidas pelo usuário.
+
 ## Critérios de aceite do MVP
 1. Um usuário leigo consegue, sem instruções, escolher um modelo, trocar todos os textos e gerar um PDF em menos de 10 minutos.
 2. Ao fechar e reabrir o navegador, o mapa continua lá.
